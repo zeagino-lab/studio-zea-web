@@ -400,3 +400,15 @@ Requieren aprobación explícita del usuario antes de implementar: cambios de pr
 **DECISIONES:** A partir de ahora, los documentos de sincronización con ChatGPT (resúmenes ejecutivos, prompts) se generan en `PAGINA WEB\Bitacoras\`, no en `docs/` del repositorio. `docs/` queda para documentación versionada propia del sitio (instructivos, la auditoría de redes, el prompt puntual de contenido/redes). La Bitácora técnica (este archivo, `AGENTS.md`) sigue siendo la única fuente de verdad y sigue viviendo dentro del repositorio, sin cambios.
 **PENDIENTES:** Confirmar con el usuario si también quiere mover `docs/AUDITORIA_CONTENIDO_REDES_2026-09-09.md` y `docs/PROMPT_CHATGPT_CONTENIDO_REDES_2026-09-09.md` a `Bitacoras/`, o si esos se quedan versionados en el repositorio. Los mismos pendientes de fondo de las entradas anteriores (Facebook/LinkedIn, credenciales de solo lectura GA4/Cloudflare, aprobación de Zaraz) y los commits pendientes de `git push`.
 **SIGUIENTE ACCIÓN:** Esperar confirmación del usuario sobre el punto anterior; seguir pendiente el `git push`.
+
+### TAREA: Guía editorial de LinkedIn a partir de las correcciones del usuario
+**OBJETIVO:** El usuario pidió registrar en el repositorio y en el protocolo el estilo de sus publicaciones de LinkedIn, para que se reconozcan como STUDIO ZEA en estructura, escritura e imagen.
+**ESTADO:** Completado (documento), a la espera de que el usuario apruebe los puntos marcados como "Propuesto".
+**ARCHIVOS MODIFICADOS:** `docs/GUIA_EDITORIAL_LINKEDIN.md` (nuevo) y esta entrada.
+**CAMBIOS:** Ninguno en `index.html` ni en `PRICING`.
+**DEPENDENCIAS:** Ninguna.
+**PRUEBAS REALIZADAS:** Comparación línea por línea entre el texto enviado el 01/01/2027 y el texto editado por el usuario en LinkedIn. Conteo de láminas comprobado con el índice del proyecto: 46+29+21+20+14+12+11, más portada e índice, son 155.
+**PROBLEMAS DETECTADOS:** La segunda línea editada atribuye a la edificación una proporción que es de láminas (50 de 155). Se avisó al usuario.
+**DECISIONES:** LinkedIn queda confirmado como canal activo, en el perfil personal de Gino Zea; cierra ese pendiente de la auditoría del 09/09/2026. Se publica martes y viernes, siempre con aprobación previa.
+**PENDIENTES:** Aprobar la firma, `#STUDIOZEA` y el pie "STUDIO ZEA". Facebook sigue sin confirmar.
+**SIGUIENTE ACCIÓN:** Aplicar la guía en la publicación del martes 05/01/2027 y añadir al registro las correcciones que haga el usuario.
